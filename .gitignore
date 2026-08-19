@@ -1,0 +1,11 @@
+.streamlit/secrets.toml
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+
+tmdb_5000_movies.csv
+tmdb_5000_credits.csv
+movie_dict.pkl
+similarity.pkl
